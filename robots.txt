@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rajeshdumpeti.github.io/trainer-pro-charlotte/sitemap.xml
